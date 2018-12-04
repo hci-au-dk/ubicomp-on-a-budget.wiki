@@ -1,6 +1,7 @@
 ## Installing webstrates file system (WFS)
+The webstrate file system allow you to connect to and develop webstrates on your local computer via the file system. This allow you to use any editor, provided it updates the file when it changes on the disk. 
 
-The webstrate file system requires git, Github Desktop (Windows) and nodejs/npm. 
+The webstrate file system requires git, Github Desktop (Windows) and nodejs/npm.
 
 ### On Windows
 
