@@ -1,4 +1,4 @@
-# Hack day zero
+## Hack day zero
 
 **Friday the 30th of November 2018, 13.00 - 15.00 in Ada-333**
 
