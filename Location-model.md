@@ -1,5 +1,6 @@
 ## Location model
 **Henrik: Under development**
+
 This is location model to be used for naming webstrates that are associated with locations and installations in Ada and Hopper. The naming scheme ensures that we can easily identify and locate specific webstrates in the increasing messy landscape of our prototypes.
 
 The model follows the hierarchy of the real world in the sense that an object is in a room, which is on a building, which is in a neighbourhood, in a city, in a regions, in a country, continent, planet, solar system, galaxy -- you get the point. We assume that a specific room, e.g. ada-123 is fixed and cannot be in another building. We also assume that an object, e.g. a tablet, cannot be in two locations at once. In principle, every entity should be associated with an information substrate (e.g. webstrate). Therefor, a given webstrate following this model refers to a specific location entity or device. This allow us to identify and develop place-specific applications.
