@@ -1,0 +1,1 @@
+`webstrate.uploadAsset()`
