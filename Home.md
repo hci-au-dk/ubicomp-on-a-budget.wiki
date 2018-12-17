@@ -18,7 +18,7 @@ Improv theatre  has **say yes** as its first and most prominent rule. In ideatio
 We recognise that your research is important and have priority. We welcome you to join with the expertise and knowledge you have, but would kindly ask you to leave your research mindset "at the door". This means:
 
 1. Don't kill ideas by asking what is the research contribution
-2. Don't question ideas as novel
+2. Don't kill an idea because it's not novel from a research perspective ([Simpson's did it!](https://knowyourmeme.com/memes/the-simpsons-did-it))
 3. Don't expect everyone to work on or buy into _your_ research ideas
 4. Allow stuff to evolve and grow within the community
 
