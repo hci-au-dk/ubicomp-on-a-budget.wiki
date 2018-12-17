@@ -42,6 +42,11 @@ We voted on each idea (see whiteboard below) and crystallised the selected ideas
 Following is a brief summary of the status of the individual components developed from the list above:
 
 #### GIF play on touch
+We want our profile pictures on the office signs to come alive like the portraits in Harry Potter.
+We also want them to be interactive and attract the attention of passersby.
+The minimal prototype idea was to have them play a looping GIF and then play a different one on touch.
+The next steps are to integrate other sensor-based / implicit ways of triggering different GIFs. This includes the below ideas that will eventually be integrated as different trigger events, eliciting different responses.
+[Demo webstrate (where it is integrated into an office sign)](https://proxemics.cs.au.dk/popular-jellyfish-52/)
 
 #### Motion detection
 We want to detect movement in front of the tablet/office-sign. Ideally, we want to identify when a) people pass by, b) direction of movement, and c) if people stop and look at the tablet.
