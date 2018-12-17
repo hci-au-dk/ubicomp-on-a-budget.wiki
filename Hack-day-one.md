@@ -68,6 +68,8 @@ Status:
 
 #### Gyroscope data integration
 
+[Demo webstrate](https://proxemics.cs.au.dk/david-playground/)
+
 #### Detect audio input
 
 
