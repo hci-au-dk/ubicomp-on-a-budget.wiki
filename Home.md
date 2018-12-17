@@ -12,7 +12,7 @@ Welcome to the ubicomp on a budget wiki. Here we document the technologies, exam
 We have decided on a few guiding principles for the project and the hacking sessions. This is to avoid getting stuck and inhibit our creativity and ideas.
 
 ### 0. Say YES
-Improv theatre  has **say yes** as its first and most prominent rule. In ideation, you have to agree with what the participants suggest and try to run with it regardless. This does not mean that the first idea is the one we will work on at a given moment or that we wont abandon an idea if it turns out to be infeasible.
+Improv theatre  has **say yes** as its first and most prominent rule. In ideation, you have to agree with what the participants suggest and try to run with it. **Ideas need to be explored a bit before we know if they are good or not**. This does not mean that the first idea is the one we will work on at a given moment or that we wont abandon an idea if it turns out to be infeasible.
 
 ### 1. Leave your research at the door
 We recognise that your research is important and have priority. We welcome you to join with the expertise and knowledge you have, but would kindly ask you to leave your research mindset "at the door". This means:
