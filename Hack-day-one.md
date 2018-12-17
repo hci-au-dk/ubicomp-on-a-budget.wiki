@@ -57,8 +57,9 @@ Status:
 6. Emit window events on movement (left, right, stopped) []
 7. Recognise facing front []
 8. Performance test on Samsung tablet []
+9. Improve load of OpenCV.js []
 
-[Demo webstrate]()
+[Demo webstrate](https://proxemics.cs.au.dk/office-sign-cv-module/)
 
 #### Gyroscope data integration
 
