@@ -23,9 +23,9 @@ We recognise that your research is important and have priority. We welcome you t
 4. Allow stuff to evolve and grow within the community
 
 ### 2. Free of use information
-Taking inspiration from the [Chatnam House Rules](https://www.chathamhouse.org/chatham-house-rule) with a small addendum :Participants are free to use any information, ideas, code, concepts etc. discussed at the hacks and in the project, but should coordinate and be inclusive if using it outside the project. 
+Taking inspiration from the [Chatnam House Rules](https://www.chathamhouse.org/chatham-house-rule) with a small addendum: Participants are free to use any information, ideas, code, concepts etc. discussed at the hacks and in the project, but should coordinate and be inclusive if using it outside the project. 
 
-So please be inclusive and invite people to tag along, if ideas get a second life outside the project.
+So please be inclusive and invite people to tag along, if ideas get a second life outside the project as code, design and publication.
 
 ### 3. Do-ocracy
 The initiative is a do-ocracy ([see](https://ecpr.eu/filestore/paperproposal/ad428c3d-6653-4bc6-9885-42b1fa260c60.pdf)), meaning that those who take action gets to shape what we do onwards. At every hack session we will shortly discuss the last activities from the last sessions and make decisions on how we want to proceed. Thus, **show up, participate and through that, give direction!**
