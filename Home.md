@@ -23,7 +23,7 @@ We recognise that your research is important and have priority. We welcome you t
 4. Allow stuff to evolve and grow within the community
 
 ### 2. Free of use information
-
+Taking inspiration from the [Chatnam House Rules](https://www.chathamhouse.org/chatham-house-rule), _participants are free to use the information_ discussed at the meeting. We 
 
 Any information, idea, code, concept etc. share within the hack sessions is free of use. Coordinate and be inclusive if:
     1. Consider
