@@ -23,10 +23,7 @@ We recognise that your research is important and have priority. We welcome you t
 4. Allow stuff to evolve and grow within the community
 
 ### 2. Free of use information
-Taking inspiration from the [Chatnam House Rules](https://www.chathamhouse.org/chatham-house-rule), _participants are free to use the information_ discussed at the meeting. We 
-
-Any information, idea, code, concept etc. share within the hack sessions is free of use. Coordinate and be inclusive if:
-    1. Consider
+Taking inspiration from the [Chatnam House Rules](https://www.chathamhouse.org/chatham-house-rule) with a small addendum:Participants are free to use information, ideas, code, concepts etc. discussed at the meeting, but should coordinate and be inclusive if using it outside the project. So, if you decide to implement and idea discussed at the hacks for something else -- invite people to participate; if you decide to write about the initiative or some of the ideas -- invite people to participate. 
 
 ### 3. Do-ocracy
 
