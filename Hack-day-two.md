@@ -8,9 +8,17 @@ _Feel free to add if you feel something is missing_
 
 ### Agenda
 
-1.
-2.
-3.
+1. Discussing last sessions ideas and progress
+2. Ideation onwards
+3. 
+
+### Ideas on data viz
+1. Exhibition Hall -- explore bibliography ()
+
+
+### Future session ideas
+1. Andreas talk about his system
+2. Using the Webstrate CSV data store
 
 
 
