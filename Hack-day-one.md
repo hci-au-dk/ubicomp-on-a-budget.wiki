@@ -67,7 +67,7 @@ Status:
 [Demo webstrate](https://proxemics.cs.au.dk/office-sign-cv-module/)
 
 #### Gyroscope data integration
-
+Issue: We need to check if the tablets can be updated to capture data.
 [Demo webstrate](https://proxemics.cs.au.dk/david-playground/)
 
 #### Detect audio input
