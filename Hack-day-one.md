@@ -71,7 +71,7 @@ Issue: We need to check if the tablets can be updated to capture data.
 [Demo webstrate](https://proxemics.cs.au.dk/david-playground/)
 
 #### Detect audio input
-
+[Trigger based on noise threshold event](https://proxemics.cs.au.dk/joaobelo/)
 
 
 ### Pictures
